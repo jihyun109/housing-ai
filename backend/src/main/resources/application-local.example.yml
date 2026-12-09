@@ -1,0 +1,14 @@
+# 이 파일을 복사해 application-local.yml로 만들고 값을 채운다.
+# application-local.yml은 .gitignore에 포함되어 커밋되지 않는다.
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/housing_ai?serverTimezone=Asia/Seoul&characterEncoding=UTF-8
+    username: root
+    password: your-password
+
+jwt:
+  secret: change-this-to-a-random-string-at-least-32-bytes-long
+  access-token-expiration-ms: 3600000
+
+public-data:
+  service-key: your-data-go-kr-service-key
